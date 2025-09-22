@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "TradeWeaver AI",
+    "subtitle": "Built with Zara",
+    "description": "TradeWeaver AI is a Base Mini App built with Zara.",
+    "iconUrl": "https://0co.to/images/zara-2.png",
+    "homeUrl": "https://8151b1f23f9c48b99d1511fc037867c7-wfhi.vercel.app",
+    "splashImageUrl": "https://8151b1f23f9c48b99d1511fc037867c7-wfhi.vercel.app/splash.png",
+    "splashBackgroundColor": "#000000",
+    "heroImageUrl": "https://8151b1f23f9c48b99d1511fc037867c7-wfhi.vercel.app/image.png",
+    "tagline": "TradeWeaver AI",
+    "screenshotUrls": [
+      "https://8151b1f23f9c48b99d1511fc037867c7-wfhi.vercel.app/screenshot.png",
+      "https://8151b1f23f9c48b99d1511fc037867c7-wfhi.vercel.app/screenshot.png"
+    ],
+    "primaryCategory": "social",
+    "tags": [
+      "base",
+      "miniapp",
+      "onchainkit"
+    ],
+    "webhookUrl": "https://8151b1f23f9c48b99d1511fc037867c7-wfhi.vercel.app/api/webhook"
+  }
+}
